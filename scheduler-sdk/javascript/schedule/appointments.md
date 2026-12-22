@@ -497,7 +497,7 @@ By default, when dragging an appointment to the edges (top or bottom in vertical
 
 ### Controlling scroll speed while dragging an event
 
-The scrolling speed while dragging an appointment to the Scheduler edges can be controlled within the [`dragStart`](../api/schedule#dragstart) event by setting desired values for [`scrollBy`](../api/schedule/scrollOptions#scrollby) and [`timeDelay`](../api/schedule/scrollOptions#timedelay) options. Default values are 30 minutes for `scrollBy` and 100 ms for `timeDelay`.
+The scrolling speed while dragging an appointment to the Scheduler edges can be controlled within the [`dragStart`](../api/schedule#dragstart) event by setting desired values for [`scrollBy`](https://ej2.syncfusion.com/documentation/api/schedule/scrolloptions#scrollby) and [`timeDelay`](https://ej2.syncfusion.com/documentation/api/schedule/scrolloptions#timedelay) options. Default values are 30 minutes for `scrollBy` and 100 ms for `timeDelay`.
 
 {% tabs %}
 {% highlight ts tabtitle="index.js" %}
@@ -517,7 +517,7 @@ The scrolling speed while dragging an appointment to the Scheduler edges can be 
 
 When an event is dragged to either the left or right extreme edges of the Scheduler and held for a few seconds without dropping, auto-navigation of date ranges can be enabled. This allows the Scheduler to navigate back and forth between the current date range. By default, this action is set to `false`. To enable it, set [`navigation`](../api/schedule/dragEventArgs#navigation) to `true` within the [`dragStart`](../api/schedule#dragstart) event.
 
-By default, the navigation delay is set to 2000 ms, determining how long a user must drag and hold appointments at the extremities. A custom delay value can be set using the [`timeDelay`](../api/schedule/scrollOptions#timedelay) option within the [`dragStart`](../api/schedule#dragstart) event.
+By default, the navigation delay is set to 2000 ms, determining how long a user must drag and hold appointments at the extremities. A custom delay value can be set using the [`timeDelay`](https://ej2.syncfusion.com/documentation/api/schedule/scrolloptions#timedelay) option within the [`dragStart`](../api/schedule#dragstart) event.
 
 {% tabs %}
 {% highlight ts tabtitle="index.js" %}
@@ -672,7 +672,7 @@ By default, resizing events is allowed on all Scheduler views except Agenda and 
 
 ### Disable scrolling on resize action
 
-By default, when resizing an appointment and its handler reaches the edge of the Scheduler, scrolling occurs along with event resizing. To prevent this scrolling action, set the [`scroll`](../api/schedule/resizeEventArgs#scroll) value to `false` within the [`resizeStart`](../api/schedule#resizestart) event.
+By default, when resizing an appointment and its handler reaches the edge of the Scheduler, scrolling occurs along with event resizing. To prevent this scrolling action, set the [`scroll`](https://ej2.syncfusion.com/documentation/api/schedule/resizeeventargs#scroll) value to `false` within the [`resizeStart`](../api/schedule#resizestart) event.
 
 {% tabs %}
 {% highlight ts tabtitle="index.js" %}
@@ -690,7 +690,7 @@ By default, when resizing an appointment and its handler reaches the edge of the
 
 ### Controlling scroll speed while resizing an event
 
-The scrolling speed when resizing an appointment to the Scheduler edges can be controlled by setting the desired value for the [`scrollBy`](../api/schedule/scrollOptions#scrollby) option within the [`resizeStart`](../api/schedule#resizestart) event.
+The scrolling speed when resizing an appointment to the Scheduler edges can be controlled by setting the desired value for the [`scrollBy`](https://ej2.syncfusion.com/documentation/api/schedule/scrolloptions#scrollby) option within the [`resizeStart`](../api/schedule#resizestart) event.
 
 {% tabs %}
 {% highlight ts tabtitle="index.js" %}
@@ -708,7 +708,7 @@ The scrolling speed when resizing an appointment to the Scheduler edges can be c
 
 ### Setting resize time interval
 
-By default, when resizing an appointment, it extends or shrinks at 30-minute intervals. To change this default resize interval, set appropriate values to the [`interval`](../api/schedule/resizeEventArgs#interval) option within the [`resizeStart`](../api/schedule#resizestart) event.
+By default, when resizing an appointment, it extends or shrinks at 30-minute intervals. To change this default resize interval, set appropriate values to the [`interval`](https://ej2.syncfusion.com/documentation/api/schedule/resizeeventargs#interval) option within the [`resizeStart`](../api/schedule#resizestart) event.
 
 {% tabs %}
 {% highlight ts tabtitle="index.js" %}

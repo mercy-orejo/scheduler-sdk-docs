@@ -87,7 +87,7 @@ loadCldr(
     );
 ```
 
-> The `Localization` library allows you to localize default text content of the DatePicker. The DatePicker component has static text for  **today** feature that can be changed to other cultures (Arabic, Deutsch, French, etc.) by defining the [`locale`](../api/datepicker/#locale) value and translation object.
+> The `Localization` library allows you to localize default text content of the DatePicker. The DatePicker component has static text for  **today** feature that can be changed to other cultures (Arabic, Deutsch, French, etc.) by defining the [`locale`](https://ej2.syncfusion.com/documentation/api/datepicker/#locale) value and translation object.
 
 Locale keywords |Text
 -----|-----
@@ -111,7 +111,7 @@ L10n.load({
 });
 ```
 
-* Set the culture by using the [`locale`](../api/datepicker/#locale) property. The below code example, initialize the DatePicker component in `German` culture with corresponding localized text.
+* Set the culture by using the [`locale`](https://ej2.syncfusion.com/documentation/api/datepicker/#locale) property. The below code example, initialize the DatePicker component in `German` culture with corresponding localized text.
 
 ```ts
 //Load the L10n from ej2-base
@@ -166,7 +166,7 @@ The following example demonstrates the DatePicker in `German` culture.
 ## Right-To-Left
 
 The DatePicker supports right-to-left functionality for languages like Arabic, Hebrew to displays the text in the right-to-left direction. Use
-[`enableRtl`](../api/datepicker/#enablertl) property to set the RTL direction.
+[`enableRtl`](https://ej2.syncfusion.com/documentation/api/datepicker/#enablertl) property to set the RTL direction.
 
 ```ts
 
